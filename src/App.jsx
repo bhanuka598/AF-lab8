@@ -5,6 +5,7 @@ import heroImg from './assets/hero.png'
 import Greeting from './components/Greeting'
 import NavBar from './components/Navbar'
 import Footer from './components/Footer'
+import Card from './components/Card'
 import './App.css'
 
 function App() {
@@ -12,11 +13,28 @@ function App() {
 
   return (
     <>
-      <div>
+      <div className='app-container'>
         <main style={{ flex: 1, padding: '20px' }}>
+          {/* ... previous Navbar and Greeting ... */}
           <NavBar />
           <Greeting />
+
+          <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap', padding: '20px' }}>
+            <Card 
+              image="https://placeholder.com" 
+              title="Web Design" 
+              description="High-quality custom websites built with React and Vite."
+              price="499"
+            />
+            <Card 
+              image="https://placeholder.com" 
+              title="App Development" 
+              description="Mobile-first applications for iOS and Android platforms."
+              price="999"
+            />
+          </div>
         </main>
+        {/* ... Footer ... */}
         <Footer />
       </div>
     </>
