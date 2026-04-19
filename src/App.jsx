@@ -7,6 +7,7 @@ import NavBar from './components/Navbar'
 import Footer from './components/Footer'
 import Card from './components/Card'
 import Button from './components/Button'
+import Banner from './components/Banner'
 import './App.css'
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <NavBar />
           <Greeting />
 
+          {/* ... Card examples ... */}
           <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap', padding: '20px' }}>
             <Card 
               image="https://placeholder.com" 
@@ -35,6 +37,7 @@ function App() {
             />
           </div>
 
+          {/* ... Button examples ... */}
           <div style={{ display: 'flex', gap: '10px', alignItems: 'center', padding: '20px' }}>
             {/* Examples of different configurations */}
             <Button variant="primary" size="lg">Large Primary</Button>
@@ -46,6 +49,26 @@ function App() {
             <Button variant="danger" size="sm">Small Delete</Button>
             
             <Button variant="secondary">Standard Gray</Button>
+          </div>
+
+          {/* ... Banner examples ... */}
+          <div>
+            {/* Example with Background Image */}
+            <Banner 
+              title="Summer Collection 2024"
+              subtitle="Get up to 50% off on all new arrivals."
+              image="https://unsplash.com"
+              ctaText="Shop Now"
+              onCtaClick={() => console.log('Redirecting...')}
+            />
+
+            {/* Example with just Background Color */}
+            <Banner 
+              title="Join Our Newsletter"
+              subtitle="Stay updated with the latest tech news."
+              bgColor="#2f2f2f"
+              ctaText="Subscribe"
+            />
           </div>
           
         </main>
