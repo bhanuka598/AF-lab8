@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import Greeting from './components/Greeting'
+import NavBar from './components/Navbar'
 import './App.css'
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
     <>
       <div>
         <main>
+          <NavBar />
           <Greeting />
         </main>
       </div>
