@@ -8,6 +8,7 @@ import Footer from './components/Footer'
 import Card from './components/Card'
 import Button from './components/Button'
 import Banner from './components/Banner'
+import Testimonial from './components/Testimonial'
 import './App.css'
 
 function App() {
@@ -70,6 +71,22 @@ function App() {
               ctaText="Subscribe"
             />
           </div>
+
+          {/* ... Testimonial examples ... */}
+          <section style={{ padding: '50px', display: 'flex', gap: '20px', flexWrap: 'wrap', justifyContent: 'center' }}>
+            <Testimonial 
+              quote="This platform completely changed how we build apps. The Vite setup is lightning fast!"
+              name="Sarah Jenkins"
+              role="Senior Developer"
+              photo="https://pravatar.cc"
+            />
+            <Testimonial 
+              quote="The best UI components I've used in years. Simple to customize and very lightweight."
+              name="Marcus Chen"
+              role="Product Designer"
+              photo="https://pravatar.cc"
+            />
+          </section>
           
         </main>
         {/* ... Footer ... */}
