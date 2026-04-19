@@ -1,0 +1,30 @@
+.footer {
+  background-color: #1a1a1a;
+  color: #888;
+  padding: 2rem 0;
+  margin-top: auto; /* Helpful if using flexbox on the wrapper */
+  text-align: center;
+  border-top: 1px solid #333;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer-socials a {
+  color: #646cff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-socials a:hover {
+  text-decoration: underline;
+}

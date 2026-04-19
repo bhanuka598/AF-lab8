@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import Greeting from './components/Greeting'
 import NavBar from './components/Navbar'
+import Footer from './components/Footer'
 import './App.css'
 
 function App() {
@@ -12,10 +13,11 @@ function App() {
   return (
     <>
       <div>
-        <main>
+        <main style={{ flex: 1, padding: '20px' }}>
           <NavBar />
           <Greeting />
         </main>
+        <Footer />
       </div>
     </>
   )
