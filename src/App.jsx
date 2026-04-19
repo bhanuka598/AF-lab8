@@ -6,6 +6,7 @@ import Greeting from './components/Greeting'
 import NavBar from './components/Navbar'
 import Footer from './components/Footer'
 import Card from './components/Card'
+import Button from './components/Button'
 import './App.css'
 
 function App() {
@@ -33,6 +34,20 @@ function App() {
               price="999"
             />
           </div>
+
+          <div style={{ display: 'flex', gap: '10px', alignItems: 'center', padding: '20px' }}>
+            {/* Examples of different configurations */}
+            <Button variant="primary" size="lg">Large Primary</Button>
+            
+            <Button variant="outline" onClick={() => alert('Clicked!')}>
+              Outline Alert
+            </Button>
+            
+            <Button variant="danger" size="sm">Small Delete</Button>
+            
+            <Button variant="secondary">Standard Gray</Button>
+          </div>
+          
         </main>
         {/* ... Footer ... */}
         <Footer />

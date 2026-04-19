@@ -1,0 +1,39 @@
+/* Base styles */
+.btn {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+/* Variants */
+.btn-primary {
+  background-color: #646cff;
+  color: white;
+}
+.btn-primary:hover { background-color: #535bf2; }
+
+.btn-secondary {
+  background-color: #2f2f2f;
+  color: white;
+}
+.btn-secondary:hover { background-color: #3f3f3f; }
+
+.btn-outline {
+  background-color: transparent;
+  border-color: #646cff;
+  color: #646cff;
+}
+.btn-outline:hover { background-color: rgba(100, 108, 255, 0.1); }
+
+.btn-danger {
+  background-color: #ff4747;
+  color: white;
+}
+
+/* Sizes */
+.btn-sm { padding: 0.4rem 0.8rem; font-size: 0.8rem; }
+.btn-md { padding: 0.6rem 1.2rem; font-size: 1rem; }
+.btn-lg { padding: 0.8rem 1.6rem; font-size: 1.2rem; }
